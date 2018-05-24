@@ -14,5 +14,5 @@ In the above example :-
 * Item Purchased has categorical data - 2 possible values: Yes or No
 
 * As part of preprocessing we covert categorical data into numerical data by assigning a fixed number to each of the valid values for a categorical variable
-  * in the above example for the item purchased categorical variable we can assign **1** for Yes and **0** for no to convert the values into numerical data 
+  * in the above example for the item purchased categorical variable we can assign **1** for *Yes* and **0** for *No* to convert the values into numerical data 
 
