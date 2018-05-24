@@ -46,7 +46,7 @@ imputer = Imputer(missing_values="NaN", strategy="mean", axis=0)
 imputer = imputer.fit(x[:, 1:3])
 x[:, 1:3] = imputer.transform(x[:, 1:3])
 
-# label encode categorical data
+# encode categorical data
 from sklearn.preprocessing import LabelEncoder, OneHotEncoder
 label_encoder_x = LabelEncoder()
 X[:, 0] = label_encoder_x.fit_transform(X[:, 0])
