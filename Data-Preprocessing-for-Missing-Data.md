@@ -4,5 +4,6 @@
   * fill with mean value for the column
   * fill with the next available value in the same column
 
+---
 
-#### fill with mean value for the column
+#### Fill with mean value for the column
