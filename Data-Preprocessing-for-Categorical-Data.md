@@ -1,5 +1,5 @@
 #### What is a Categorical Data
-* Any data that can have value from a limited no of values is known as categorical data
+* Any data that can take a value from a limited number of values is known as categorical data
 
 **Example**
 
