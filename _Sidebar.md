@@ -2,7 +2,7 @@
 ---
 * [Data Preprocessing](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing)
 * [Regression](https://github.com/lpatra/ml-guide/wiki/Regression)
-* Classification
+* [Classification](https://github.com/lpatra/ml-guide/wiki/Classification)
 * Clustering
 * Association Rule Learning
 * Reinforcement Learning
