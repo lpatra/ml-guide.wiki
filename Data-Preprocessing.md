@@ -25,7 +25,7 @@ In the above example :-
 ---
 
 This step might transform data in the following ways :-
-* Missing Data
-* Categorical Data
-* Feature Scaling
-* Split into Training Set & Test Set
+* [Missing Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Missing-Data)
+* [Categorical Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Categorical-Data)
+* [Feature Scaling](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Feature-Scaling)
+* Spitting data into [Training and Test Set](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Training-and-Test-Set)
