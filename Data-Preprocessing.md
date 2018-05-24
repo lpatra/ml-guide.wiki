@@ -10,10 +10,13 @@ The basic objective of all machine learning model is to predict the **dependent*
 
 **Example**
 
-Country | Age | Salary | Purchased
-------- | --- | ------ | ---------
+Country | Age | Salary | Item Purchased
+------- | --- | ------ | --------------
 Ireland | 25 | 70000 | Yes
 UK | 35 | 90000 | No
 Germany | 32 | 60000 | Yes
 
+In the above example -
+* Country, Age, Salary are independent variables
+* Item Purchased is dependent variable
 
