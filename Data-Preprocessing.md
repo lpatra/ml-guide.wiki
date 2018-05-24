@@ -7,3 +7,13 @@ The data in the machine learning process can be divided into 2 groups -
 * **dependent** variable(s) - **Y**
 
 The basic objective of all machine learning model is to predict the **dependent** variable(s) for the given **independent** variable(s)
+
+**Example**
+
+Country | Age | Salary | Purchased
+------- | --- | ------ | ---------
+Ireland | 25 | 70000 | Yes
+UK | 35 | 90000 | No
+Germany | 32 | 60000 | Yes
+
+
