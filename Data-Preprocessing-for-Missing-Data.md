@@ -7,3 +7,10 @@
 ---
 
 #### Fill with mean value for the column
+
+```python
+import numpy as np
+import pandas as pd
+
+
+```
