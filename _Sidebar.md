@@ -3,6 +3,7 @@
 * [Data Preprocessing](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing)
   * [Missing Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Missing-Data)
   * [Categorical Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Categorical-Data)
+  * [Feature Scaling](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Feature-Scaling)
 * [Regression](https://github.com/lpatra/ml-guide/wiki/Regression)
 * [Classification](https://github.com/lpatra/ml-guide/wiki/Classification)
 * [Clustering](https://github.com/lpatra/ml-guide/wiki/Classification)
