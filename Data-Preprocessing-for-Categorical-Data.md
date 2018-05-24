@@ -1,1 +1,18 @@
-Data Preprocessing for Categorical Data
+#### What is a Categorical Data
+* Any data that can have value from a limited no of values is known as categorical data
+
+**Example**
+
+Country | Age | Salary | Item Purchased
+------- | --- | ------ | --------------
+Ireland | 25 | 70000 | Yes
+UK | 35 | 90000 | No
+Germany | 32 | 60000 | Yes
+
+In the above example :-
+* Country has categorical data - 3 possible values here
+* Item Purchased has categorical data - 3 possible values (Yes/No)
+
+* As part of preprocessing we covert categorical data into numerical data by assigning a fixed number to each of the valid values for a categorical variable
+  * in the above example for the item purchased categorical variable we can assign **1** for Yes and **0** for no to convert the values into numerical data 
+
