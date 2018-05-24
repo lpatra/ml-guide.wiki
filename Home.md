@@ -1,5 +1,4 @@
 # Machine Learning Guide
----
 ## Major topics
 * [Data Preprocessing](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing)
 * [Regression](https://github.com/lpatra/ml-guide/wiki/Regression)
