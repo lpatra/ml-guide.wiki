@@ -1,4 +1,4 @@
-#### What is a Categorical Data
+#### What is Categorical Data ?
 * Any data that can take a value from a limited number of values is known as categorical data
 
 **Example**
