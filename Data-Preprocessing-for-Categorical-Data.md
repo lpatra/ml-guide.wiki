@@ -14,11 +14,11 @@ In the above example :-
 * Item Purchased has categorical data - 2 possible values: Yes or No
 
 * As part of preprocessing we convert categorical data into numerical data by assigning a fixed number to each of the valid values for a categorical variable
-  * in the above example for the Country categorical variable we can substitute as follows:
+  * In the above example for the Country categorical variable we can substitute as follows:
     * **0** for Ireland
     * **1** for UK 
     * **2** for Germany
-  * this is also called as label encoding as we are encoding the labels
+  * This is also called as label encoding as we are encoding the labels
   * But to compensate for numerical distortion (*2 > 1 > 0* might suggest *Germany > UK > Ireland*), we introduce dummy variables
   * So we can encode Country as follows
 
