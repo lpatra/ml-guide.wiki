@@ -32,7 +32,10 @@ If the *independent variable* is *time* the model is forecasting future values, 
 * The coefficients  (b<sub>0</sub>, b<sub>1</sub> ... b<sub>n</sub>) are linear - hence its still a linear regression
 
 #### Support Vector for Regression (SVR)
-
+* SVR performs linear regression in a higher dimensional space
+* Each data point in the training set represents its own dimension
+* The kernel transforms the observation data point into a vector k<sup>-></sup>
+* Linear regression is performed on those vectors
 
 #### Decision Tree Classification
 
