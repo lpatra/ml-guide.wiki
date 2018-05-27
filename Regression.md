@@ -8,8 +8,8 @@ If the *independent variable* is *time* the model is forecasting future values, 
 2. Multiple Linear Regression
 3. Polynomial Regression
 4. Support Vector for Regression (SVR)
-5. Decision Tree Classification
-6. Random Forest Classification
+5. Decision Tree Regression
+6. Random Forest Regression
 
 ---
 
@@ -37,8 +37,9 @@ If the *independent variable* is *time* the model is forecasting future values, 
 * The kernel transforms the observation data point into a vector k<sup>-></sup>
 * Linear regression is performed on those vectors
 
-#### Decision Tree Classification
+#### Decision Tree Regression
 * Build a decision tree to partition the observation data into various group and determine their bounds
 
-#### Random Forest Classification
+#### Random Forest Regression
+* A type of ensemble learning
 * Building multiple decision trees out of k random observation data points
