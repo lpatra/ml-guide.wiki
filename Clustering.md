@@ -55,4 +55,20 @@ y_kmeans = kmeans.fit_predict(x)
        * Take the two closest cluster and make them one cluster - that form N-2 clusters
        * Continue above step until there is 1 cluster
      * Dendograms to store intermediate data
+     
+```python
+import numpy as np
+import pandas as pd
+
+import matplotlib.pyplot as plt
+
+
+data = pd.read_csv("data-file.csv")
+x = data.iloc[:, [3,4]].values
+
+...
+
+
+```
+
    * Divisive - top down approach
