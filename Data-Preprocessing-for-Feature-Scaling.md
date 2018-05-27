@@ -11,7 +11,30 @@ Age | Salary
 
 In the above example :-
 * Age of people has to be between `1 - 150` while Salary can be anywhere betweeen `0 - few millions`
-* Such disparity in range of values and introduce errors in mathematical models as the euclidean distance between the observations will be dominated by one of the variables
+* Such disparity in range of values introduces errors in mathematical models as the euclidean distance between the observations will be dominated by one of the variables
 * Hence we have to bring them to same scale to minimize the disparity
 
+---
+
+## Feature Scaling of Data
+
+```python
+
+import numpy as np
+import pandas as pd
+
+data = pd.read_csv("data.csv")
+x = data.iloc[:, :-1].values
+y = data.iloc[:, -1].values
+
+from sklearn.cross_validation import train_test_split
+from sklearn.preprocessing import StandardScaler
+
+x_train, x_test, y_train, y_test = 
+test_train_split(x, y, test_size=0.2, random_state=0)
+
+sc_x = StandardScaler()
+x_train = sc_x.fit_transform(x_train)
+x_test = sc_x.transform(x_test)
+```
  
