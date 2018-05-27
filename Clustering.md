@@ -8,6 +8,6 @@ Clustering is similar to classification, but the basis is different. In Clusteri
 ---
 
 #### K-Means Clustering
-
+* Identify clusters of data
 
 #### Hierarchical Clustering
