@@ -34,12 +34,14 @@ x = data.iloc[:, [3,4]].values
 from sklearn.cluster import KMeans
 wcss = []
 for i in range(1, 11):
-    kmeans = KMeans(n_clusters=i, init="k-means++", max_iter=300, n_init=10, random_state=0)
+    kmeans = KMeans(n_clusters=i, init="k-means++", 
+                    max_iter=300, n_init=10, random_state=0)
     kmeans.fit(x)
     wcss.append(kemans.inertia_)
 
 # apply kmeans to cluster
-kmeans = KMeans(n_clusters=5, init="k-means++", max_iter=300, n_init=10, random_state=0)
+kmeans = KMeans(n_clusters=5, init="k-means++", 
+                max_iter=300, n_init=10, random_state=0)
 y_kmeans = kmeans.fit_predict(x)
 
 
