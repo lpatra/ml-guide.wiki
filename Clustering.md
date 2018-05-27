@@ -4,3 +4,10 @@ Clustering is similar to classification, but the basis is different. In Clusteri
 
 1. K-Means Clustering
 2. Hierarchical Clustering
+
+---
+
+#### K-Means Clustering
+
+
+#### Hierarchical Clustering
