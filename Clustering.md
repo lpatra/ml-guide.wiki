@@ -20,4 +20,24 @@ Clustering is similar to classification, but the basis is different. In Clusteri
        * minimum WCSS (within-cluster sum of squares)
        * After a certain number of cluster size the law of diminishing returns kicks in
 
+```python
+import numpy as np
+import pandas as pd
+
+import matplotlib.pyplot as plt
+
+
+data = pd.read_csv("data-file.csv")
+x = data.iloc[:, [3,4]].values
+
+# using elbow method to find the optimal number of clusters
+from sklearn.cluster import KMeans
+wcss = []
+for i in range(1, 11):
+    kmeans = KMeans(n_clusters=i, init="k-means++", max_iter=300, n_init=10, random_state=0)
+    kmeans.fit(x)
+    wcss.append(kemans.inertia_)
+
+```
+
 2. #### Hierarchical Clustering
