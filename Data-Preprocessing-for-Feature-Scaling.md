@@ -27,11 +27,15 @@ data = pd.read_csv("data.csv")
 x = data.iloc[:, :-1].values
 y = data.iloc[:, -1].values
 
-from sklearn.cross_validation import train_test_split
+# splitting data into training and test set
 from sklearn.preprocessing import StandardScaler
 
 x_train, x_test, y_train, y_test = 
 test_train_split(x, y, test_size=0.2, random_state=0)
+
+
+# Feature scaling x_train & x_test data sets
+from sklearn.cross_validation import train_test_split
 
 sc_x = StandardScaler()
 x_train = sc_x.fit_transform(x_train)
