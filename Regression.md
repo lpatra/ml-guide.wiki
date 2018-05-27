@@ -15,7 +15,10 @@ If the *independent variable* is *time* the model is forecasting future values, 
 
 
 #### Simple Linear Regression
-
+* Find the line that best fits the equation for the training dataset
+  * y = b<sub>0</sub> + b<sub>1</sub>*x </bold>
+* Best fit is determined by - the (b<sub>0</sub>, b<sub>1</sub>) for which 
+  * sum_of_all (y - y^)<sup>2</sup> is minimum
 
 #### Multiple Linear Regression
 
