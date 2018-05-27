@@ -18,6 +18,6 @@ Clustering is similar to classification, but the basis is different. In Clusteri
       * Most libraries do take care of this phenomenon
     * How to choose right number of clusters ?
        * minimum WCSS
-       * WCSS = sum of mean square distance of all points from their cluster centroid
+       * WCSS = sum of square of distances of all points from their cluster centroid
 
 2. #### Hierarchical Clustering
