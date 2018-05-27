@@ -48,3 +48,9 @@ y_kmeans = kmeans.fit_predict(x)
 ```
 
 2. #### Hierarchical Clustering
+   * Aglomerative - bottom up approach
+     * Make each datapoint a single-point cluster
+     * take the two and make them  one cluster - that forms N-1 clusters
+     * Take the two closest cluster and make them one cluster - that form N-2 clusters
+     * Continue above step until there is 1 cluster
+   * Divisive - top down approach
