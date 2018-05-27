@@ -16,12 +16,13 @@ If the *independent variable* is *time* the model is forecasting future values, 
 
 #### Simple Linear Regression
 * Find the line that best fits the equation for the training dataset
-  * y = b<sub>0</sub> + b<sub>1</sub>*x </bold>
+  * y = b<sub>0</sub> + b<sub>1</sub>*x
 * Best fit is determined by - the (b<sub>0</sub>, b<sub>1</sub>) for which 
   * sum_of_all (y - y^)<sup>2</sup> is minimum
 
 #### Multiple Linear Regression
-
+* Find the line that best fits the equation for the training dataset
+  * y = b<sub>0</sub> + b<sub>1</sub>*x<sub>1</sub> + b<sub>2</sub>*x<sub>2</sub> + b<sub>3</sub>*x<sub>3</sub> ... b<sub>n</sub>*x<sub>n</sub>
 
 #### Polynomial Regression
 
