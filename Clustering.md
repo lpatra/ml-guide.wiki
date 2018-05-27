@@ -38,6 +38,11 @@ for i in range(1, 11):
     kmeans.fit(x)
     wcss.append(kemans.inertia_)
 
+# apply kmeans to cluster
+kmeans = KMeans(n_clusters=5, init="k-means++", max_iter=300, n_init=10, random_state=0)
+y_kmeans = kmeans.fit_predict(x)
+
+
 ```
 
 2. #### Hierarchical Clustering
