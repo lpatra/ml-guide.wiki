@@ -14,6 +14,8 @@ Clustering is similar to classification, but the basis is different. In Clusteri
      * Assign each datapoint to the closest(euclidean or something else based on business use case) centroid => that forms K clusters
      * Computer and place the new centroid of each cluster
      * Reassign each data point to the new closest centroid and keep doing all the steps again as long as no further reassignment can happen
-    * Beware of *random initialization trap*
+    * Beware of *random initialization trap* - use K-Means ++ algorithim
+      * Most libraries do take care of this phenomenon
+    * How to choose right number of clusters ?
 
 2. #### Hierarchical Clustering
