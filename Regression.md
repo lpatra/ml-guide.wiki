@@ -38,6 +38,7 @@ If the *independent variable* is *time* the model is forecasting future values, 
 * Linear regression is performed on those vectors
 
 #### Decision Tree Classification
-
+* Build a decision tree to partition the observation data into various group and determine their bounds
 
 #### Random Forest Classification
+* Building multiple decision trees out of k random observation data points
