@@ -26,9 +26,10 @@ If the *independent variable* is *time* the model is forecasting future values, 
 * Beware of Dummy variable trap - always omit one
 * P-Value to to eliminate the independent variables that do not significantly predict the dependent variables
 
-#### Polynomial Regression
+#### Polynomial Linear Regression
 * Find the curve that best fits the equation for the training dataset
   * y = b<sub>0</sub> + b<sub>1</sub>*x<sub>1</sub> + b<sub>2</sub>*x<sub>1</sub><sup>2</sup> + b<sub>3</sub>*x<sub>1</sub><sup>3</sup> ... b<sub>n</sub>*x<sub>1</sub><sup>n</sup>
+* The coefficients  (b<sub>0</sub>, b<sub>1</sub> ... b<sub>n</sub>) are linear - hence its still a linear regression
 
 #### Support Vector for Regression (SVR)
 
