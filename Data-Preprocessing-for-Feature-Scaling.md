@@ -14,7 +14,7 @@ In the above example :-
 * Such disparity in range of values introduces errors in mathematical models as the euclidean distance between the observations will be dominated by one of the variables
 * Hence we have to bring them to same scale to minimize the disparity
 
-Although all models do not depend on euclidean distance, yet some of those model converge/run much better on feature scaled data. eg. decision trees
+Although all models do not depend on euclidean distance, yet some of those models converge/run much better on feature scaled data. eg. decision trees
 
 ---
 
