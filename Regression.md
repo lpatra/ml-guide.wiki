@@ -41,5 +41,7 @@ If the *independent variable* is *time* the model is forecasting future values, 
 * Build a decision tree to partition the observation data into various group and determine their bounds
 
 #### Random Forest Regression
-* A type of ensemble learning
 * Building multiple decision trees out of k random observation data points
+* Build n decision trees
+* Predicted value is the average of all values predicted by all n decision trees
+* A type of ensemble learning - more tolerant to change of values in some observation points as not all trees will be affected by change in some observation data points
