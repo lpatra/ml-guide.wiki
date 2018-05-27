@@ -19,5 +19,6 @@ Clustering is similar to classification, but the basis is different. In Clusteri
     * How to choose right number of clusters ?
        * minimum WCSS
        * WCSS = sum of square of distances of all points from their cluster centroid
+       * After a certain number of cluster size the law of diminishing returns kicks in
 
 2. #### Hierarchical Clustering
