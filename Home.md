@@ -6,7 +6,7 @@
   * [Feature Scaling](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Feature-Scaling) 
 * [Regression](https://github.com/lpatra/ml-guide/wiki/Regression)
 * [Classification](https://github.com/lpatra/ml-guide/wiki/Classification)
-* [Clustering](https://github.com/lpatra/ml-guide/wiki/Classification)
+* [Clustering](https://github.com/lpatra/ml-guide/wiki/Clustering)
 * [Association Rule Learning](https://github.com/lpatra/ml-guide/wiki/Association-Rule-Learning)
 * [Reinforcement Learning](https://github.com/lpatra/ml-guide/wiki/Reinforcement-Learning)
 * [Natural Language Processing](https://github.com/lpatra/ml-guide/wiki/Natural-Language-Processing)
