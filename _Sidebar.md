@@ -1,6 +1,6 @@
 **[Home](https://github.com/lpatra/ml-guide/wiki)**
 ---
-* ### Machine Learning
+* **Machine Learning**
   * [Data Preprocessing](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing)
     * [Missing Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Missing-Data)
     * [Categorical Data](https://github.com/lpatra/ml-guide/wiki/Data-Preprocessing-for-Categorical-Data)
@@ -18,4 +18,4 @@
 
  ---
 
-* ### Python Data Science Basics
+* **Python Data Science Basics**
