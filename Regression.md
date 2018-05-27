@@ -10,3 +10,23 @@ If the *independent variable* is *time* the model is forecasting future values, 
 4. Support Vector for Regression (SVR)
 5. Decision Tree Classification
 6. Random Forest Classification
+
+---
+
+
+#### Simple Linear Regression
+
+
+#### Multiple Linear Regression
+
+
+#### Polynomial Regression
+
+
+#### Support Vector for Regression (SVR)
+
+
+#### Decision Tree Classification
+
+
+#### Random Forest Classification
