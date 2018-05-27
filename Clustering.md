@@ -17,8 +17,7 @@ Clustering is similar to classification, but the basis is different. In Clusteri
     * Beware of *random initialization trap* - use K-Means ++ algorithim
       * Most libraries do take care of this phenomenon
     * How to choose right number of clusters ?
-       * minimum WCSS
-       * WCSS = sum of square of distances of all points from their cluster centroid
+       * minimum WCSS (within-cluster sum of squares)
        * After a certain number of cluster size the law of diminishing returns kicks in
 
 2. #### Hierarchical Clustering
