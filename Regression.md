@@ -23,7 +23,8 @@ If the *independent variable* is *time* the model is forecasting future values, 
 #### Multiple Linear Regression
 * Find the line that best fits the equation for the training dataset
   * y = b<sub>0</sub> + b<sub>1</sub>*x<sub>1</sub> + b<sub>2</sub>*x<sub>2</sub> + b<sub>3</sub>*x<sub>3</sub> ... b<sub>n</sub>*x<sub>n</sub>
-* Beware of Dummy variable trap
+* Beware of Dummy variable trap - always omit one
+* P-Value to to eliminate the independent variables that do not significantly predict the dependent variables
 
 #### Polynomial Regression
 
