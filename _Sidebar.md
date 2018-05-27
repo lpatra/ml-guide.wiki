@@ -15,7 +15,5 @@
   * [Deep Learning](https://github.com/lpatra/ml-guide/wiki/Deep-Learning)
   * [Dimensionality Reduction](https://github.com/lpatra/ml-guide/wiki/Dimensionality-Reduction)
   * [Model Selection and Boosting](https://github.com/lpatra/ml-guide/wiki/Model-Selection-and-Boosting)
-
  ---
-
 * **Python Data Science Basics**
