@@ -43,10 +43,13 @@ y = data.iloc[:, -1].values
 
 # encode categorical data
 from sklearn.preprocessing import LabelEncoder, OneHotEncoder
+
 label_encoder_x = LabelEncoder()
 x[:, 0] = label_encoder_x.fit_transform(x[:, 0])
+
 one_hot_encoder = OneHotEncoder(categorical_features=[0])
 x = one_hot_encoder.fit_transform(x).toarray()
+
 label_encoder_x = LabelEncoder()
 x[:, 0] = label_encoder_x.fit_transform(x[:, 0])
 ```
