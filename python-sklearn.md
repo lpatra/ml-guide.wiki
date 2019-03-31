@@ -1,24 +1,24 @@
-- Data Preprocessing for building good training sets
-  - Dealing with missing data
+- **Data Preprocessing** for building good training sets
+  - Dealing with **missing data**
     - Identifying missing values in tabular data
     - Eliminating samples or features with missing data
     - Imputing missing values - sklearn estimator api
-  - Handling categorical data
+  - Handling **categorical data**
     - Nominal features
     - Ordinal features
     - Encoding class labels
     - One Hot encoding on nominal features
-  - Partitioning data into training and test data set
-  - Brining features on to the same scale
-  - Selecting meaningful fetaures
-    - L1 and L2 regularization as penalties against model complexities
-    - Feature selection algorithims
+  - Partitioning data into **training** and **test** data set
+  - **Feature Scaling** - Brining features on to the same scale
+  - Selecting meaningful features
+    - L1 and L2 regularisation as penalties against model complexities
+    - Feature selection algorithms
       - Sequential
       - Random forest
-- Compressing data via dimensionality reduction
-  - PCA - Principal Component Analysis
+- Compressing data via **dimensionality reduction**
+  - **PCA** - Principal Component Analysis
     - for unsupervised data compression
-  - LDA - Linear Discriminant Analysis
+  - **LDA** - Linear Discriminant Analysis
     - supervised dimensionality reduction technique for maximising class separability
-  - KPCA - Kernel PCA
+  - **KPCA** - Kernel PCA
     - Non Linear dimensionality reduction
